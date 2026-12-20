@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Verastix Signature Studio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <img src="https://www.verastix.com/verastix_logo.png" alt="Verastix" />
+        <h1>Email signature studio</h1>
+        <p>Create your official team email signature.</p>
+      </header>
+
+      <section>
+        <label>
+          Full name
+          <input id="name" value="Abhishek Kandel" maxlength="100" />
+        </label>
+        <label>
+          Designation
+          <input
+            id="role"
+            value="Co-Founder &amp; Chief Technology Officer"
+            maxlength="150"
+          />
+        </label>
+        <label>
+          Team profile URL (optional)
+          <input
+            id="profile"
+            type="url"
+            placeholder="https://www.verastix.com/…"
+          />
+        </label>
+        <label>
+          LinkedIn (optional)
+          <input id="linkedin" type="url" placeholder="https://…" />
+        </label>
+        <label>
+          GitHub (optional)
+          <input id="github" type="url" placeholder="https://…" />
+        </label>
+        <label>
+          Personal website / portfolio (optional)
+          <input id="website" type="url" placeholder="https://…" />
+        </label>
+        <label>
+          Behance (optional)
+          <input id="behance" type="url" placeholder="https://…" />
+        </label>
+        <label>
+          Dribbble (optional)
+          <input id="dribbble" type="url" placeholder="https://…" />
+        </label>
+        <label>
+          Google Scholar / ORCID (optional)
+          <input id="scholar" type="url" placeholder="https://…" />
+        </label>
+        <label>
+          Other professional link (optional)
+          <input id="other" type="url" placeholder="https://…" />
+        </label>
+        <label>
+          Company email (optional)
+          <input id="email" type="email" placeholder="name@verastix.com" />
+        </label>
+        <label>
+          Professional phone (optional)
+          <input id="phone" type="tel" placeholder="+977 …" />
+        </label>
+      </section>
+
+      <h2>Live preview</h2>
+      <div class="preview" id="preview"></div>
+
+      <div class="actions">
+        <button id="copy">Copy formatted signature</button>
+        <button id="html">Copy HTML</button>
+      </div>
+
+      <p id="status" role="status" aria-live="polite"></p>
+
+      <details open>
+        <summary>How to install your signature</summary>
+        <p>
+          Gmail: Settings → See all settings → General → Signature → Create new.
+          Paste, select the signature for new emails and replies, then save
+          changes.
+        </p>
+        <p>
+          Outlook: Settings → Accounts → Signatures (or Mail → Compose and
+          reply). Create a signature, paste, select it as default and save.
+          Classic Outlook: File → Options → Mail → Signatures.
+        </p>
+      </details>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,1 +1,4 @@
-# company-signature
+# Verastix Email Signature Generator
+Static, dependency-free signature studio. Open index.html for a preview, or run `python3 -m http.server 8000` and visit http://localhost:8000 for clipboard support. For GitHub Pages, push these files to a repository, enable Pages from the main branch root, and use the HTTPS URL. Optional custom domain: configure signature.verastix.com in Pages and set its DNS CNAME to the repository owner's GitHub Pages hostname; verify ownership and enable HTTPS. No DNS changes are made by this project. The official logo is loaded from the Verastix website; recipients may block remote images. Gmail and Outlook may adjust formatting. Test with a real sent email before rollout. No employee data is transmitted by the application itself.
+
+Optional professional links: LinkedIn, GitHub, portfolio, Behance, Dribbble, research profile and other link, plus email and phone. Empty fields are omitted.
